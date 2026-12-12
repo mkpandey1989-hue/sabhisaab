@@ -1,0 +1,1 @@
+services-demo.html — JS error: Not implemented: HTMLCanvasElement.prototype.getContext (without installing the canvas npm package)
