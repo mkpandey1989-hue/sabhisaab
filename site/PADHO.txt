@@ -1,0 +1,2 @@
+FIX15DEC (v2) - Chowkidar ko bhejo -> "🩹 Fix pack lagao". Pehle lage patch "pehle se laga" dikhenge, naye (D8 D9 N7) lagenge.
+Strategy/setting/order nahi badalta. Khula trade / Nifty market ho to restart Chowkidar safe samay par karega.
