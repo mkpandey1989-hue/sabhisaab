@@ -247,6 +247,8 @@ def ga4_run(body):
         svc = build("analyticsdata", "v1beta",
                     credentials=creds(["https://www.googleapis.com/auth/analytics.readonly"]),
                     cache_discovery=False)
+        if not body.get("dateRanges"):         # v3.9.11: 'abhi site par' = realtime report ("A dateRange is required" 18 baar)
+            return svc.properties().runRealtimeReport(property="properties/" + GA4, body=body).execute()
         return svc.properties().runReport(property="properties/" + GA4, body=body).execute()
     except Exception as e:
         print("ga4 fail:", str(e)[:200]); return None
